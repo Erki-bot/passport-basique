@@ -1,0 +1,162 @@
+[
+  {
+    "username": "jdoe1",
+    "password": "pass1234",
+    "firstname": "John",
+    "lastname": "Doe",
+    "email": "jdoe1@example.com",
+    "phone": "+1234567890"
+  },
+  {
+    "username": "asmith2",
+    "password": "secret567",
+    "firstname": "Alice",
+    "lastname": "Smith",
+    "email": "asmith2@example.com",
+    "phone": "+1234567891"
+  },
+  {
+    "username": "bwayne3",
+    "password": "batman123",
+    "firstname": "Bruce",
+    "lastname": "Wayne",
+    "email": "bwayne3@example.com",
+    "phone": "+1234567892"
+  },
+  {
+    "username": "ckent4",
+    "password": "superman321",
+    "firstname": "Clark",
+    "lastname": "Kent",
+    "email": "ckent4@example.com",
+    "phone": "+1234567893"
+  },
+  {
+    "username": "dprince5",
+    "password": "wonder789",
+    "firstname": "Diana",
+    "lastname": "Prince",
+    "email": "dprince5@example.com",
+    "phone": "+1234567894"
+  },
+  {
+    "username": "pparker6",
+    "password": "spider456",
+    "firstname": "Peter",
+    "lastname": "Parker",
+    "email": "pparker6@example.com",
+    "phone": "+1234567895"
+  },
+  {
+    "username": "tstark7",
+    "password": "ironman999",
+    "firstname": "Tony",
+    "lastname": "Stark",
+    "email": "tstark7@example.com",
+    "phone": "+1234567896"
+  },
+  {
+    "username": "nsummers8",
+    "password": "cyclops888",
+    "firstname": "Scott",
+    "lastname": "Summers",
+    "email": "nsummers8@example.com",
+    "phone": "+1234567897"
+  },
+  {
+    "username": "jlane9",
+    "password": "loislane123",
+    "firstname": "Lois",
+    "lastname": "Lane",
+    "email": "jlane9@example.com",
+    "phone": "+1234567898"
+  },
+  {
+    "username": "hquinn10",
+    "password": "harley999",
+    "firstname": "Harley",
+    "lastname": "Quinn",
+    "email": "hquinn10@example.com",
+    "phone": "+1234567899"
+  },
+  {
+    "username": "bbanner11",
+    "password": "hulkpower",
+    "firstname": "Bruce",
+    "lastname": "Banner",
+    "email": "bbanner11@example.com",
+    "phone": "+1234567900"
+  },
+  {
+    "username": "sscott12",
+    "password": "wasp123",
+    "firstname": "Hope",
+    "lastname": "Van Dyne",
+    "email": "sscott12@example.com",
+    "phone": "+1234567901"
+  },
+  {
+    "username": "srogers13",
+    "password": "capamerica",
+    "firstname": "Steve",
+    "lastname": "Rogers",
+    "email": "srogers13@example.com",
+    "phone": "+1234567902"
+  },
+  {
+    "username": "nromanoff14",
+    "password": "blackwidow",
+    "firstname": "Natasha",
+    "lastname": "Romanoff",
+    "email": "nromanoff14@example.com",
+    "phone": "+1234567903"
+  },
+  {
+    "username": "sstrange15",
+    "password": "magic456",
+    "firstname": "Stephen",
+    "lastname": "Strange",
+    "email": "sstrange15@example.com",
+    "phone": "+1234567904"
+  },
+  {
+    "username": "thor16",
+    "password": "asgard321",
+    "firstname": "Thor",
+    "lastname": "Odinson",
+    "email": "thor16@example.com",
+    "phone": "+1234567905"
+  },
+  {
+    "username": "luthor17",
+    "password": "lexluthor",
+    "firstname": "Lex",
+    "lastname": "Luthor",
+    "email": "luthor17@example.com",
+    "phone": "+1234567906"
+  },
+  {
+    "username": "rreyes18",
+    "password": "beetle999",
+    "firstname": "Jaime",
+    "lastname": "Reyes",
+    "email": "rreyes18@example.com",
+    "phone": "+1234567907"
+  },
+  {
+    "username": "vvalkyrie19",
+    "password": "valhala123",
+    "firstname": "Brunnhilde",
+    "lastname": "Valkyrie",
+    "email": "vvalkyrie19@example.com",
+    "phone": "+1234567908"
+  },
+  {
+    "username": "bwilson20",
+    "password": "falcon789",
+    "firstname": "Sam",
+    "lastname": "Wilson",
+    "email": "bwilson20@example.com",
+    "phone": "+1234567909"
+  }
+]

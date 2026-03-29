@@ -1,0 +1,25 @@
+{
+  "name": "passport",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/connect-sqlite3": "^0.9.6",
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@types/node": "^25.5.0",
+    "connect-sqlite3": "^0.9.16",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}
